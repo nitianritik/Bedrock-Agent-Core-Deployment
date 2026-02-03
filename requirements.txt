@@ -1,0 +1,11 @@
+# Bedrock AgentCore SDK and CLI
+bedrock-agentcore>=1.0.0
+bedrock-agentcore-starter-toolkit>=0.2.0
+boto3>=1.34.0
+
+# Optional: use Bedrock models from your agent (uncomment when ready)
+# boto3>=1.34.0
+# botocore>=1.34.0
+
+# Optional: observability (uncomment for X-Ray / OpenTelemetry)
+# aws-opentelemetry-distro>=0.40.0

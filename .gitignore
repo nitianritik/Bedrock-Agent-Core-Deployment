@@ -1,0 +1,38 @@
+# Environment and secrets
+.env
+.env.local
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# Build and deploy artifacts
+deploy.zip
+deployment_package/
+deployment_package.zip
+pkg/
+*.egg-info/
+dist/
+build/
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+*.swp
+*.swo
+
+# AgentCore toolkit (generated config may contain account-specific data)
+# .bedrock_agentcore.yaml
+
+# Logs and temp
+*.log
+tmp/
+temp/
